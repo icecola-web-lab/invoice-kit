@@ -1,0 +1,382 @@
+{
+  "common": {
+    "skipToMainContent": "跳至主要內容",
+    "calculator": "計算工具",
+    "guide": "指南",
+    "whenToUse": "適用情境",
+    "formula": "公式"
+  },
+  "language": {
+    "label": "語言",
+    "en": "EN",
+    "ja": "日本語",
+    "zh-Hant": "繁中",
+    "zh-Hans": "简中"
+  },
+  "nav": {
+    "home": "首頁",
+    "invoice": "發票",
+    "quote": "報價",
+    "lateFee": "逾期費",
+    "guide": "指南",
+    "privacy": "隱私",
+    "terms": "條款"
+  },
+  "footer": {
+    "note": "為自由工作者與小型工作室提供的多語系開票工具。"
+  },
+  "home": {
+    "meta": {
+      "title": "發票、報價與逾期費計算工具",
+      "description": "免費多語系工具，幫你計算發票總額、專案報價、訂金、稅金與逾期費。"
+    },
+    "eyebrow": "發票與報價工具",
+    "title": "更快完成專案定價、發出更清楚的發票，並處理逾期付款",
+    "description": "免費工具，幫你計算發票總額、專案報價、訂金、稅金與逾期費。適合自由工作者、顧問與小型工作室。",
+    "primaryCta": "打開發票計算工具",
+    "secondaryCta": "閱讀發票與報價差異指南",
+    "toolsKicker": "核心工具",
+    "toolsTitle": "從你需要的工具開始",
+    "cards": {
+      "invoice": {
+        "title": "發票計算工具",
+        "description": "在同一頁計算小計、折扣、稅金、訂金與尾款。",
+        "cta": "打開發票計算工具"
+      },
+      "quote": {
+        "title": "報價計算工具",
+        "description": "把工時、成本與 buffer 轉成更清楚的專案報價。",
+        "cta": "打開報價計算工具"
+      },
+      "lateFee": {
+        "title": "逾期費計算工具",
+        "description": "估算逾期利息、固定費用與更新後應付總額。",
+        "cta": "打開逾期費計算工具"
+      }
+    },
+    "audienceTitle": "適合誰使用",
+    "audience": [
+      "想做出更清楚報價與發票的自由工作者。",
+      "想標準化定價與收款流程的顧問。",
+      "需要管理訂金、尾款與逾期款項的小型工作室。"
+    ],
+    "valueTitle": "為什麼有用",
+    "value": [
+      "不需要帳號，也不需要試算表。",
+      "依照真實的客戶報價與收款流程設計。",
+      "第一天就支援多語系，方便擴大分發。"
+    ],
+    "faqTitle": "常見問題",
+    "faq": [
+      {
+        "question": "這些工具能取代會計軟體嗎？",
+        "answer": "不能。它們是幫你在送出發票、報價或催款前，先把數字算清楚。"
+      },
+      {
+        "question": "小型代理或工作室也能用嗎？",
+        "answer": "可以。這些工具適合個人接案者、顧問與小型服務團隊。"
+      },
+      {
+        "question": "需要註冊帳號嗎？",
+        "answer": "不用，全部直接在瀏覽器中完成。"
+      }
+    ]
+  },
+  "calculators": {
+    "invoice": {
+      "meta": {
+        "title": "稅金、訂金與尾款的發票計算工具",
+        "description": "快速計算發票小計、折扣、稅金、訂金與最終應收尾款。"
+      },
+      "title": "發票計算工具",
+      "description": "用這個工具估算發票小計、稅額、訂金與剩餘尾款。",
+      "formTitle": "發票輸入",
+      "usage": [
+        "發送發票前確認最終金額。",
+        "把專案拆成訂金與尾款。",
+        "不用打開試算表也能加入稅金與折扣。"
+      ],
+      "formulaSubtotal": "小計 = 服務金額 + 費用",
+      "formulaTotalDue": "應付總額 = （小計 − 折扣）+ 稅金",
+      "relatedTitle": "想先算出專案報價？",
+      "relatedDescription": "先用報價工具算出專案價格，再轉成更清楚的發票總額。",
+      "relatedCta": "打開報價計算工具",
+      "fields": {
+        "serviceAmount": "服務金額",
+        "serviceAmountHint": "稅前的主要工作或專案金額。",
+        "expenses": "費用",
+        "expensesHint": "交通、軟體、材料或其他代墊成本。",
+        "discountRate": "折扣百分比",
+        "discountRateHint": "套用在稅前的可選折扣。",
+        "taxRate": "稅率",
+        "taxRateHint": "輸入你要加在發票上的稅率。",
+        "depositRate": "訂金百分比",
+        "depositRateHint": "如果你會先收一部分款項，就在這裡輸入。"
+      },
+      "results": {
+        "totalDue": "應付總額",
+        "balanceDue": "剩餘尾款",
+        "taxAmount": "稅額",
+        "depositAmount": "訂金金額",
+        "summary": "當小計為 {subtotal}、折扣為 {discount}、訂金為 {deposit} 時，發票總額為 {total}。"
+      },
+      "errors": {
+        "invalidNumbers": "請在所有欄位輸入有效數字。",
+        "invalidRange": "金額與比例不能為負數。",
+        "invalidPercentage": "折扣與訂金百分比必須介於 0 到 100 之間。",
+        "emptyInvoice": "請輸入服務金額或費用後再計算發票。"
+      },
+      "seo": {
+        "faqTitle": "發票計算工具 FAQ",
+        "faq": [
+          {
+            "question": "稅金應該在折扣前還是折扣後計算？",
+            "answer": "很多情況下會在折扣後計算稅金，但各地規則不同，請以你所在市場或商業情境的規範為準。"
+          },
+          {
+            "question": "常見的訂金比例是多少？",
+            "answer": "很多自由工作者會使用 25% 到 50%，實際比例取決於專案規模、現金流風險與客戶關係。"
+          },
+          {
+            "question": "可以把費用和服務金額放在同一張發票嗎？",
+            "answer": "可以，只要明細清楚，很多服務型業務都會把工時與可報銷費用一起開立。"
+          }
+        ],
+        "sections": [
+          {
+            "title": "為什麼簡單的發票計算工具很重要",
+            "paragraphs": [
+              "發票錯誤常常發生在最後一步：忘記加上費用、對錯誤的基數課稅，或是在扣除訂金後算錯尾款。",
+              "快速計算工具能減少這些錯誤，讓你不用每次都重做試算表，也能給客戶更乾淨的數字。"
+            ]
+          },
+          {
+            "title": "專業發票應包含什麼",
+            "paragraphs": [
+              "一張好的發票通常會包含服務說明、日期、發票號碼、付款期限、付款方式，以及稅金或代墊費用的清楚拆分。",
+              "如果你有收訂金，也應該明確標示已付金額與剩餘尾款，讓客戶立刻知道現在該付多少。"
+            ]
+          }
+        ]
+      }
+    },
+    "quote": {
+      "meta": {
+        "title": "自由工作者專案報價計算工具",
+        "description": "根據工時、時薪、固定成本、buffer 與訂金比例計算專案報價。"
+      },
+      "title": "報價計算工具",
+      "description": "用這個工具把預估工時、單價與額外成本轉成更清楚的專案報價。",
+      "formTitle": "報價輸入",
+      "usage": [
+        "在開始工作前建立固定報價。",
+        "加入 buffer 以避免報價過低。",
+        "估算給客戶確認的訂金金額。"
+      ],
+      "formulaLabor": "人工成本 = 預估工時 × 時薪",
+      "formulaQuote": "報價總額 = 人工成本 + 固定成本 + buffer",
+      "relatedTitle": "準備把這個專案開成發票？",
+      "relatedDescription": "報價確認後，可以用發票工具拆出訂金與尾款。",
+      "relatedCta": "打開發票計算工具",
+      "fields": {
+        "estimatedHours": "預估工時",
+        "estimatedHoursHint": "你預期投入這個專案的總工時。",
+        "hourlyRate": "時薪",
+        "hourlyRateHint": "你內部用來估算的基準單價。",
+        "fixedCosts": "固定成本",
+        "fixedCostsHint": "費用、外包成本或其他固定專案成本。",
+        "bufferRate": "Buffer 百分比",
+        "bufferRateHint": "為修改、溝通與範圍風險預留空間。",
+        "depositRate": "訂金百分比",
+        "depositRateHint": "你希望在開始前先收取的比例。"
+      },
+      "results": {
+        "totalQuote": "報價總額",
+        "depositAmount": "訂金金額",
+        "balanceDue": "剩餘尾款",
+        "effectiveRate": "有效時薪",
+        "summary": "在 {hours} 小時、buffer {buffer}、訂金 {deposit} 的情況下，報價總額為 {total}。"
+      },
+      "errors": {
+        "invalidNumbers": "請在所有欄位輸入有效數字。",
+        "invalidRange": "工時必須大於 0，單價與成本不能為負數。",
+        "invalidPercentage": "訂金百分比必須介於 0 到 100 之間。"
+      },
+      "seo": {
+        "faqTitle": "報價計算工具 FAQ",
+        "faq": [
+          {
+            "question": "為什麼報價要加 buffer？",
+            "answer": "buffer 可以吸收修改輪次、溝通成本與估時誤差，避免專案利潤比預期更低。"
+          },
+          {
+            "question": "需要把時薪計算過程展示給客戶嗎？",
+            "answer": "不一定。很多接案者會在內部用時薪計算，再對客戶呈現更清楚的固定報價。"
+          },
+          {
+            "question": "報價單裡可以直接寫訂金要求嗎？",
+            "answer": "可以。把訂金比例放進報價或提案裡，能讓付款預期更清楚。"
+          }
+        ],
+        "sections": [
+          {
+            "title": "為什麼專案報價更容易被接受",
+            "paragraphs": [
+              "客戶通常更喜歡固定報價，因為預算邊界更清楚。比起開放式時薪計費，單一數字更容易評估與核准。",
+              "對你來說，報價也讓你有機會為複雜度、協調成本與成果價值定價，而不只是計算執行時間。"
+            ]
+          },
+          {
+            "title": "如何讓報價更可靠",
+            "paragraphs": [
+              "先建立現實的工時預估，再加入固定成本與有意識的 buffer。目的不是隨意墊高價格，而是反映真實交付風險。",
+              "如果範圍仍不明確，請在提案中列出前提條件，並明確定義什麼情況算額外工作。"
+            ]
+          }
+        ]
+      }
+    },
+    "lateFee": {
+      "meta": {
+        "title": "逾期發票費用計算工具",
+        "description": "估算未付款發票的逾期利息、固定費與更新後應付總額。"
+      },
+      "title": "逾期費計算工具",
+      "description": "用這個工具估算逾期利息、固定費與更新後應付總額。",
+      "formTitle": "逾期費輸入",
+      "usage": [
+        "估算未付款發票的逾期成本。",
+        "用更新後的數字準備催款提醒。",
+        "比較單利與固定費的做法。"
+      ],
+      "formulaDailyInterest": "每日利息 = 發票金額 × 年利率 ÷ 365",
+      "formulaLateFee": "逾期費 = 每日利息 × 逾期天數 + 固定費",
+      "relatedTitle": "想先算出原始發票金額？",
+      "relatedDescription": "在估算逾期費之前，先計算小計、稅金、訂金與尾款。",
+      "relatedCta": "打開發票計算工具",
+      "fields": {
+        "invoiceAmount": "發票金額",
+        "invoiceAmountHint": "加上逾期費之前的未付款金額。",
+        "annualInterestRate": "年利率",
+        "annualInterestRateHint": "使用你的付款條款或當地規則中的利率。",
+        "daysLate": "逾期天數",
+        "daysLateHint": "距離付款期限已經過了多少天。",
+        "fixedFee": "固定逾期費",
+        "fixedFeeHint": "加在利息之外的固定費用。"
+      },
+      "results": {
+        "totalLateFee": "逾期費總額",
+        "newAmountDue": "更新後應付總額",
+        "interestFee": "利息部分",
+        "dailyInterest": "每日利息",
+        "summary": "在年利率 {rate}、逾期 {days} 天的情況下，逾期費為 {fee}，更新後總額為 {total}。"
+      },
+      "errors": {
+        "invalidNumbers": "請在所有欄位輸入有效數字。",
+        "invalidRange": "發票金額必須大於 0，利率、天數與費用不能為負數。"
+      },
+      "seo": {
+        "faqTitle": "逾期費計算工具 FAQ",
+        "faq": [
+          {
+            "question": "每張發票都能加收逾期費嗎？",
+            "answer": "這取決於合約、付款條款與當地規則。這個工具提供的是估算，不是法律意見。"
+          },
+          {
+            "question": "應該用利息、固定費，還是兩者都用？",
+            "answer": "有些業務只用其中一種，也有些兩者併用。正確做法取決於你的條款與市場慣例。"
+          },
+          {
+            "question": "催款提醒裡應該包含什麼？",
+            "answer": "通常應包含原始發票號碼、原始到期日、更新後應付金額，以及簡短清楚的付款方式說明。"
+          }
+        ],
+        "sections": [
+          {
+            "title": "為什麼逾期費計算很重要",
+            "paragraphs": [
+              "當付款延遲時，數字不清楚會讓催收更慢。明確的逾期費估算能讓你發出更準確的提醒，而不是在信件來回中臨時算數。",
+              "它也能幫你比較固定費、單利，或兩者並用，哪一種更適合你的條款。"
+            ]
+          },
+          {
+            "title": "謹慎使用逾期費",
+            "paragraphs": [
+              "逾期費在合約、發票條款或提案中預先寫明時最有效。事後突然追加，容易造成摩擦或爭議。",
+              "請保持說明清楚、計算透明，並讓客戶能快速理解更新後需要支付的金額。"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "guide": {
+    "meta": {
+      "title": "發票、報價與估價有什麼不同？",
+      "description": "了解什麼時候該發 Estimate、Quote 或 Invoice，以及它們如何影響客戶預期。"
+    },
+    "title": "發票 vs 報價 vs 估價",
+    "description": "在送出下一份客戶文件前，用這份指南搞懂 Estimate、Quote 與 Invoice 之間的差異。",
+    "summaryTitle": "先看結論",
+    "summaryText": "Estimate 是前期的大致區間。Quote 是在開始前給客戶的較明確價格提案。Invoice 則是在訂金、里程碑或完工後，用來請款的正式文件。",
+    "cards": {
+      "estimate": {
+        "title": "Estimate",
+        "description": "當範圍仍不夠清楚，只想先建立價格預期時使用。"
+      },
+      "quote": {
+        "title": "Quote",
+        "description": "當範圍較清楚，準備提出具體價格、訂金與交付前提時使用。"
+      },
+      "invoice": {
+        "title": "Invoice",
+        "description": "當你要請客戶支付已經約定好的金額，例如訂金、階段款或尾款時使用。"
+      }
+    },
+    "checklistTitle": "實務檢查清單",
+    "checklist": [
+      "需求還沒釐清時，先發 Estimate。",
+      "能清楚說明範圍、價格與前提時，發 Quote。",
+      "只有在價格或請款條件已經談妥後，才發 Invoice。",
+      "在對客文件中清楚標示訂金、稅金與付款條款。"
+    ],
+    "ctaTitle": "下一步",
+    "ctaText": "先用報價工具整理專案價格，再用發票工具拆出訂金與尾款。",
+    "quoteCta": "打開報價計算工具",
+    "invoiceCta": "打開發票計算工具",
+    "faqTitle": "指南 FAQ",
+    "faq": [
+      {
+        "question": "報價單具有法律效力嗎？",
+        "answer": "這取決於當地規則，以及客戶是否已明確接受並納入合約條款。很多情況下，只有報價單本身並不足夠。"
+      },
+      {
+        "question": "工作還沒完成就能先開發票嗎？",
+        "answer": "可以，只要你和客戶事前已經約定好訂金或階段付款。"
+      },
+      {
+        "question": "Estimate 或 Quote 要不要含稅？",
+        "answer": "可以，但最重要的是清楚說明。請明確標示是含稅還是另加。"
+      }
+    ]
+  },
+  "legal": {
+    "privacy": {
+      "title": "隱私政策",
+      "paragraphs": [
+        "本網站設計上不需要帳號或個人檔案即可使用。",
+        "如果啟用了分析工具，資料只會以彙總方式用來了解流量與改善產品。",
+        "如果你直接聯絡我們，訊息可能會被保留，用於回覆與產品改進。"
+      ]
+    },
+    "terms": {
+      "title": "使用條款",
+      "paragraphs": [
+        "本網站上的計算工具僅供資訊參考。",
+        "在將結果用於實際客戶工作前，你有責任自行確認發票、稅務、付款或法律相關決策。",
+        "我們不保證本工具適用於所有司法管轄區或商業情境。",
+        "使用本網站即表示你同意自行判斷並使用這些資訊。"
+      ]
+    }
+  }
+}

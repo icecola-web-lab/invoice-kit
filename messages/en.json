@@ -1,0 +1,382 @@
+{
+  "common": {
+    "skipToMainContent": "Skip to main content",
+    "calculator": "Calculator",
+    "guide": "Guide",
+    "whenToUse": "When to use it",
+    "formula": "Formula"
+  },
+  "language": {
+    "label": "Language",
+    "en": "EN",
+    "ja": "日本語",
+    "zh-Hant": "繁中",
+    "zh-Hans": "简中"
+  },
+  "nav": {
+    "home": "Home",
+    "invoice": "Invoice",
+    "quote": "Quote",
+    "lateFee": "Late fee",
+    "guide": "Guide",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "footer": {
+    "note": "Free multilingual invoicing tools for freelancers and small studios."
+  },
+  "home": {
+    "meta": {
+      "title": "Invoice, Quote, and Late Fee Calculators",
+      "description": "Free multilingual calculators for invoice totals, project quotes, deposits, taxes, and overdue fees."
+    },
+    "eyebrow": "Invoice and quote tools",
+    "title": "Price projects, send clearer invoices, and handle late payments faster",
+    "description": "Free calculators for invoice totals, project quotes, deposits, taxes, and late fees. Built for freelancers, consultants, and small studios.",
+    "primaryCta": "Open invoice calculator",
+    "secondaryCta": "Read the invoice vs quote guide",
+    "toolsKicker": "Core tools",
+    "toolsTitle": "Start with the calculator you need",
+    "cards": {
+      "invoice": {
+        "title": "Invoice calculator",
+        "description": "Calculate subtotal, discount, tax, deposit, and final balance due in one screen.",
+        "cta": "Open invoice calculator"
+      },
+      "quote": {
+        "title": "Quote calculator",
+        "description": "Turn hours, expenses, and a scope buffer into a cleaner project quote.",
+        "cta": "Open quote calculator"
+      },
+      "lateFee": {
+        "title": "Late fee calculator",
+        "description": "Estimate overdue interest, fixed fees, and the updated total amount due.",
+        "cta": "Open late fee calculator"
+      }
+    },
+    "audienceTitle": "Who this is for",
+    "audience": [
+      "Freelancers who want cleaner quotes and invoices.",
+      "Consultants standardizing how they price and collect payments.",
+      "Small studios handling deposits, balances, and overdue invoices."
+    ],
+    "valueTitle": "Why it works",
+    "value": [
+      "No account, spreadsheet, or setup required.",
+      "Built for real client pricing and payment workflows.",
+      "Multi-language from day one for broader distribution."
+    ],
+    "faqTitle": "Common questions",
+    "faq": [
+      {
+        "question": "Do these calculators replace accounting software?",
+        "answer": "No. They help you calculate cleaner numbers before you send an invoice, quote, or payment reminder."
+      },
+      {
+        "question": "Can I use them for agency work too?",
+        "answer": "Yes. They are useful for solo freelancers, consultants, and small service teams."
+      },
+      {
+        "question": "Do I need to create an account?",
+        "answer": "No. Everything works directly in the browser."
+      }
+    ]
+  },
+  "calculators": {
+    "invoice": {
+      "meta": {
+        "title": "Invoice Calculator for Tax, Deposit, and Balance Due",
+        "description": "Calculate invoice subtotal, discount, tax, deposit, and final balance due in seconds."
+      },
+      "title": "Invoice Calculator",
+      "description": "Use this calculator to estimate invoice subtotal, taxes, deposit amount, and remaining balance due.",
+      "formTitle": "Invoice inputs",
+      "usage": [
+        "Check the final amount before sending an invoice.",
+        "Split a project into deposit and final balance.",
+        "Add tax and discount without opening a spreadsheet."
+      ],
+      "formulaSubtotal": "Subtotal = service amount + expenses",
+      "formulaTotalDue": "Total due = (subtotal − discount) + tax",
+      "relatedTitle": "Need a project price first?",
+      "relatedDescription": "Start with a project quote, then turn it into a cleaner invoice total.",
+      "relatedCta": "Open quote calculator",
+      "fields": {
+        "serviceAmount": "Service amount",
+        "serviceAmountHint": "The main labor or project amount before tax.",
+        "expenses": "Expenses",
+        "expensesHint": "Travel, software, materials, or other pass-through costs.",
+        "discountRate": "Discount percentage",
+        "discountRateHint": "Optional discount applied before tax.",
+        "taxRate": "Tax percentage",
+        "taxRateHint": "Use the tax rate you want to include on the invoice.",
+        "depositRate": "Deposit percentage",
+        "depositRateHint": "Use this if you collect part of the total upfront."
+      },
+      "results": {
+        "totalDue": "Total due",
+        "balanceDue": "Balance due",
+        "taxAmount": "Tax amount",
+        "depositAmount": "Deposit amount",
+        "summary": "With a subtotal of {subtotal}, a discount of {discount}, and a deposit of {deposit}, the invoice total is {total}."
+      },
+      "errors": {
+        "invalidNumbers": "Enter valid numbers in every field.",
+        "invalidRange": "Amounts and rates cannot be negative.",
+        "invalidPercentage": "Discount and deposit percentages must stay between 0 and 100.",
+        "emptyInvoice": "Add a service amount or expenses to calculate an invoice."
+      },
+      "seo": {
+        "faqTitle": "Invoice calculator FAQ",
+        "faq": [
+          {
+            "question": "Should tax be applied before or after a discount?",
+            "answer": "In many workflows, tax is applied after discounts, but local rules vary. Check the rules that apply to your region and business."
+          },
+          {
+            "question": "What is a typical deposit percentage?",
+            "answer": "Many freelancers use 25% to 50%, depending on project size, cash flow risk, and client relationship."
+          },
+          {
+            "question": "Can I include expenses on the same invoice?",
+            "answer": "Yes. Many service businesses invoice labor and reimbursable costs together, as long as the breakdown is clear."
+          }
+        ],
+        "sections": [
+          {
+            "title": "Why a simple invoice calculator helps",
+            "paragraphs": [
+              "A lot of invoice mistakes happen in the last minute: forgetting to add expenses, applying tax to the wrong base, or miscalculating the remaining balance after a deposit.",
+              "A fast calculator reduces those errors and helps you send cleaner numbers to clients without building a custom spreadsheet every time."
+            ]
+          },
+          {
+            "title": "What to include on a professional invoice",
+            "paragraphs": [
+              "A strong invoice usually includes a clear service description, date, invoice number, due date, payment method, and a transparent breakdown for tax or reimbursable costs.",
+              "If you collect deposits, show the paid amount and the remaining balance so the client immediately understands what is due now."
+            ]
+          }
+        ]
+      }
+    },
+    "quote": {
+      "meta": {
+        "title": "Project Quote Calculator for Freelancers",
+        "description": "Calculate a project quote from hours, hourly rate, fixed costs, buffer, and deposit percentage."
+      },
+      "title": "Quote Calculator",
+      "description": "Use this calculator to turn estimated hours, rate, and extra costs into a cleaner project quote.",
+      "formTitle": "Quote inputs",
+      "usage": [
+        "Build a fixed quote before the work starts.",
+        "Add a scope buffer to protect against underpricing.",
+        "Estimate a deposit amount for client approval."
+      ],
+      "formulaLabor": "Labor cost = estimated hours × hourly rate",
+      "formulaQuote": "Quote total = labor cost + fixed costs + buffer",
+      "relatedTitle": "Ready to invoice the project?",
+      "relatedDescription": "Once the quote is approved, use the invoice calculator to split deposit and balance due.",
+      "relatedCta": "Open invoice calculator",
+      "fields": {
+        "estimatedHours": "Estimated hours",
+        "estimatedHoursHint": "The hours you expect to spend on the project.",
+        "hourlyRate": "Hourly rate",
+        "hourlyRateHint": "Your internal pricing baseline for the work.",
+        "fixedCosts": "Fixed costs",
+        "fixedCostsHint": "Expenses, subcontractor costs, or other flat project costs.",
+        "bufferRate": "Buffer percentage",
+        "bufferRateHint": "Extra margin for revisions, coordination, and scope risk.",
+        "depositRate": "Deposit percentage",
+        "depositRateHint": "How much of the quote should be paid upfront."
+      },
+      "results": {
+        "totalQuote": "Total quote",
+        "depositAmount": "Deposit amount",
+        "balanceDue": "Remaining balance",
+        "effectiveRate": "Effective hourly rate",
+        "summary": "For {hours} hours with a buffer of {buffer} and a deposit of {deposit}, the quote lands at {total}."
+      },
+      "errors": {
+        "invalidNumbers": "Enter valid numbers in every field.",
+        "invalidRange": "Hours must be greater than zero. Rates and costs cannot be negative.",
+        "invalidPercentage": "Deposit percentage must stay between 0 and 100."
+      },
+      "seo": {
+        "faqTitle": "Quote calculator FAQ",
+        "faq": [
+          {
+            "question": "Why add a buffer to a quote?",
+            "answer": "A buffer helps cover revision cycles, communication overhead, and estimation error so a project does not become less profitable than planned."
+          },
+          {
+            "question": "Should I show the hourly math to clients?",
+            "answer": "Not always. Many freelancers use hourly math internally, then present a clearer fixed quote to the client."
+          },
+          {
+            "question": "Can a quote include a deposit request?",
+            "answer": "Yes. Many service businesses include a deposit percentage in the quote or proposal so payment expectations are clear before work starts."
+          }
+        ],
+        "sections": [
+          {
+            "title": "Why project quotes are easier to approve",
+            "paragraphs": [
+              "Clients often prefer a fixed quote because it gives them a clearer budget boundary. A single project number feels simpler than open-ended hourly billing.",
+              "For you, a quote also creates a chance to price for complexity, coordination, and value instead of only counting execution hours."
+            ]
+          },
+          {
+            "title": "How to make a quote more reliable",
+            "paragraphs": [
+              "Start with realistic hours, then add costs and a deliberate buffer. The goal is not to inflate numbers randomly, but to reflect the true delivery risk of the work.",
+              "If the scope is still unclear, use assumptions in your proposal and define what counts as extra work before the client signs off."
+            ]
+          }
+        ]
+      }
+    },
+    "lateFee": {
+      "meta": {
+        "title": "Late Fee Calculator for Overdue Invoices",
+        "description": "Estimate overdue interest, fixed late fees, and the updated total amount due on an unpaid invoice."
+      },
+      "title": "Late Fee Calculator",
+      "description": "Use this calculator to estimate interest, fixed fees, and a new total due for overdue invoices.",
+      "formTitle": "Late fee inputs",
+      "usage": [
+        "Estimate the cost of an overdue invoice.",
+        "Prepare a payment reminder with updated numbers.",
+        "Compare simple interest and flat-fee approaches."
+      ],
+      "formulaDailyInterest": "Daily interest = invoice amount × annual rate ÷ 365",
+      "formulaLateFee": "Late fee = daily interest × days late + fixed fee",
+      "relatedTitle": "Want the original invoice amount first?",
+      "relatedDescription": "Calculate subtotal, tax, deposit, and balance before estimating overdue fees.",
+      "relatedCta": "Open invoice calculator",
+      "fields": {
+        "invoiceAmount": "Invoice amount",
+        "invoiceAmountHint": "The unpaid amount before any late fee is added.",
+        "annualInterestRate": "Annual interest rate",
+        "annualInterestRateHint": "Use the interest rate in your payment terms or local rules.",
+        "daysLate": "Days late",
+        "daysLateHint": "How many days have passed since the payment due date.",
+        "fixedFee": "Fixed late fee",
+        "fixedFeeHint": "Optional flat fee added on top of interest."
+      },
+      "results": {
+        "totalLateFee": "Total late fee",
+        "newAmountDue": "Updated amount due",
+        "interestFee": "Interest portion",
+        "dailyInterest": "Daily interest",
+        "summary": "At {rate} for {days} days, the late fee is {fee}, bringing the updated total to {total}."
+      },
+      "errors": {
+        "invalidNumbers": "Enter valid numbers in every field.",
+        "invalidRange": "Invoice amount must be greater than zero. Rates, days, and fees cannot be negative."
+      },
+      "seo": {
+        "faqTitle": "Late fee calculator FAQ",
+        "faq": [
+          {
+            "question": "Can I charge late fees on every invoice?",
+            "answer": "That depends on your contract, payment terms, and local rules. Use this as an estimate, not as legal advice."
+          },
+          {
+            "question": "Should I use interest, a fixed fee, or both?",
+            "answer": "Some businesses use one method, some use both. The right approach depends on your terms and the norms in your market."
+          },
+          {
+            "question": "What should I send with an overdue reminder?",
+            "answer": "A clear reminder usually includes the original invoice number, original due date, updated amount due, and a short payment instruction."
+          }
+        ],
+        "sections": [
+          {
+            "title": "Why overdue fee calculations matter",
+            "paragraphs": [
+              "When a payment is late, confusion often slows things down even more. A clear late fee estimate helps you send a more precise reminder and avoid improvised math in email threads.",
+              "It also helps you compare whether a fixed fee, simple interest, or a combined method fits your terms more cleanly."
+            ]
+          },
+          {
+            "title": "Use late fees carefully",
+            "paragraphs": [
+              "Late fees are usually most effective when they were already stated in your contract, invoice terms, or proposal. Surprising a client later can create friction or disputes.",
+              "Keep the language clear, show the math, and make it easy for the client to pay the updated amount quickly."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "guide": {
+    "meta": {
+      "title": "Invoice vs Quote vs Estimate: What Should You Send?",
+      "description": "Understand when to send an estimate, a quote, or an invoice, and how each one changes client expectations."
+    },
+    "title": "Invoice vs Quote vs Estimate",
+    "description": "Use this guide to understand the difference between estimates, quotes, and invoices before you send your next client document.",
+    "summaryTitle": "Quick answer",
+    "summaryText": "An estimate is an early rough range. A quote is a firmer proposed price before work begins. An invoice is the payment request you send after an agreed milestone or completed work.",
+    "cards": {
+      "estimate": {
+        "title": "Estimate",
+        "description": "Use an estimate when the scope is still fuzzy and you need to set early expectations without promising a final number."
+      },
+      "quote": {
+        "title": "Quote",
+        "description": "Use a quote when the scope is clearer and you are ready to propose a specific price, deposit, and delivery assumption."
+      },
+      "invoice": {
+        "title": "Invoice",
+        "description": "Use an invoice when you need the client to pay an agreed amount, whether that is a deposit, milestone payment, or final balance."
+      }
+    },
+    "checklistTitle": "Practical checklist",
+    "checklist": [
+      "Send an estimate when discovery is still incomplete.",
+      "Send a quote when you can explain scope, price, and assumptions clearly.",
+      "Send an invoice only after the price or billing trigger is already agreed.",
+      "Keep deposit, tax, and payment terms visible on client-facing documents."
+    ],
+    "ctaTitle": "Next step",
+    "ctaText": "Use the quote calculator to shape a client-ready number, then use the invoice calculator to split deposit and balance due.",
+    "quoteCta": "Open quote calculator",
+    "invoiceCta": "Open invoice calculator",
+    "faqTitle": "Guide FAQ",
+    "faq": [
+      {
+        "question": "Is a quote legally binding?",
+        "answer": "That depends on local rules and whether the client accepted it as part of a contract. In many cases, the quote itself is not enough without clear acceptance and terms."
+      },
+      {
+        "question": "Can I invoice before the work is finished?",
+        "answer": "Yes, if you and the client agreed on a deposit or milestone payment structure in advance."
+      },
+      {
+        "question": "Should estimates and quotes include tax?",
+        "answer": "They can, but the key is clarity. Make it obvious whether tax is included or added on top."
+      }
+    ]
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "paragraphs": [
+        "This site is designed to work without requiring an account or personal profile.",
+        "If analytics are enabled, they are used in aggregate to understand traffic and improve the product.",
+        "If you contact us directly, your message may be retained to respond and support product development."
+      ]
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "paragraphs": [
+        "The calculators on this site are provided for informational purposes only.",
+        "You are responsible for reviewing invoice, tax, payment, or legal decisions before using them in client work.",
+        "We do not guarantee suitability for every jurisdiction or business context.",
+        "By using this site, you agree to use the information at your own discretion."
+      ]
+    }
+  }
+}
